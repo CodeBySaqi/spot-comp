@@ -131,6 +131,7 @@ Data Structures & Algorithms solutions in `dsa/` (ARIN-1108 course work):
 - `astar.py` — A* search with an admissible heuristic (zero heuristic falls back to Dijkstra's); path and cost, cross-checked against Dijkstra on 30 random graphs
 - `knapsack.py` — 0/1 knapsack (dynamic programming) with optimal item reconstruction; max value and chosen items, cross-checked against brute force on 40 random instances
 - `kmp.py` — Knuth-Morris-Pratt string search in O(n + m); every occurrence including overlaps, cross-checked against a naive scan on 90 random texts
+- `rabin_karp.py` — Rabin-Karp string search with a rolling hash in O(n + m) average time; hash collisions never cause false matches (every candidate is verified), cross-checked against a naive scan and KMP on 130 random texts
 - `lcs.py` — Longest common subsequence (dynamic programming) in O(m * n); length plus one reconstructed subsequence, cross-checked against brute force on 40 random strings
 - `edit_distance.py` — Edit distance / Levenshtein distance (dynamic programming) in O(m * n); minimum edits plus one cheapest edit script, cross-checked against brute force on 30 random strings
 - `lis.py` — Longest increasing subsequence (patience sorting) in O(n log n); length plus one reconstructed subsequence, cross-checked against brute force on 40 random sequences
