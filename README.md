@@ -138,6 +138,7 @@ Data Structures & Algorithms solutions in `dsa/` (ARIN-1108 course work):
 - `graph_coloring.py` — Graph colouring (greedy Welsh-Powell + exact chromatic number via backtracking); greedy valid within Δ + 1, exact cross-checked against brute force on 30 random graphs
 - `boyer_moore.py` — Boyer-Moore string search (bad-character + good-suffix rules) in O(n + m) preprocessing; scans right to left and skips whole windows, cross-checked against a naive scan and KMP on 150 random texts
 - `z_algorithm.py` — Z-algorithm string search with the linear-time Z-function in O(n + m); one pass finds every occurrence including overlaps, cross-checked against a naive scan and KMP on 150 random texts
+- `manacher.py` — Manacher's algorithm for the longest palindromic substring in O(n); odd/even radii reused across mirrored centres, plus a palindromic-substring count, cross-checked against brute force on 210 random texts
 
 ```bash
 pip install -r requirements-dev.txt
