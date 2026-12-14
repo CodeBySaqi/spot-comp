@@ -141,6 +141,7 @@ Data Structures & Algorithms solutions in `dsa/` (ARIN-1108 course work):
 - `manacher.py` — Manacher's algorithm for the longest palindromic substring in O(n); odd/even radii reused across mirrored centres, plus a palindromic-substring count, cross-checked against brute force on 210 random texts
 - `merge_sort.py` — Merge sort (divide and conquer) in O(n log n); stable, returns a new sorted list plus an in-place variant reusing one auxiliary buffer, cross-checked against `sorted()` on 210 random lists
 - `quick_sort.py` — Quick sort (partitioning) in O(n log n) average time; median-of-three pivot plus three-way (Dutch flag) partition so sorted input and many duplicates stay fast, explicit stack keeps depth O(log n), cross-checked against `sorted()` on 210 random lists
+- `heap_sort.py` — Heap sort (binary max-heap) in guaranteed O(n log n) time with no bad case; bottom-up heap build in O(n), in-place variant uses O(1) extra space, key variant is stable via an index tie-breaker, cross-checked against `sorted()` on 210 random lists
 
 ```bash
 pip install -r requirements-dev.txt
