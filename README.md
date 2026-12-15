@@ -142,6 +142,7 @@ Data Structures & Algorithms solutions in `dsa/` (ARIN-1108 course work):
 - `merge_sort.py` — Merge sort (divide and conquer) in O(n log n); stable, returns a new sorted list plus an in-place variant reusing one auxiliary buffer, cross-checked against `sorted()` on 210 random lists
 - `quick_sort.py` — Quick sort (partitioning) in O(n log n) average time; median-of-three pivot plus three-way (Dutch flag) partition so sorted input and many duplicates stay fast, explicit stack keeps depth O(log n), cross-checked against `sorted()` on 210 random lists
 - `heap_sort.py` — Heap sort (binary max-heap) in guaranteed O(n log n) time with no bad case; bottom-up heap build in O(n), in-place variant uses O(1) extra space, key variant is stable via an index tie-breaker, cross-checked against `sorted()` on 210 random lists
+- `radix_sort.py` — Counting sort and LSD radix sort (non-comparison sorting) in O(n + k) / O(d * (n + base)); stable counting pass with a key function and a guard against absurd key ranges, radix handles negatives and huge magnitudes via a min-offset, cross-checked against `sorted()` on 420 random lists
 
 ```bash
 pip install -r requirements-dev.txt
