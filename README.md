@@ -145,6 +145,7 @@ Data Structures & Algorithms solutions in `dsa/` (ARIN-1108 course work):
 - `radix_sort.py` — Counting sort and LSD radix sort (non-comparison sorting) in O(n + k) / O(d * (n + base)); stable counting pass with a key function and a guard against absurd key ranges, radix handles negatives and huge magnitudes via a min-offset, cross-checked against `sorted()` on 420 random lists
 - `segment_tree.py` — Segment tree with lazy propagation in O(log n) per operation; range sum/min/max queries, range-add and point assignment over half-open ranges, cross-checked against a brute-force list on 60 random operation sequences
 - `fenwick_tree.py` — Fenwick tree (binary indexed tree) in O(log n) per operation; point updates, prefix/range sums over half-open ranges, and find-by-prefix-sum via binary lifting, cross-checked against a brute-force list on 60 random operation sequences
+- `trie.py` — Trie (prefix tree) for dictionary and autocomplete queries in O(word length); insert/delete with dead-branch pruning, prefix counts without walking every match, sorted prefix listing with a limit, cross-checked against a plain set on 600 random insert/delete operations
 
 ```bash
 pip install -r requirements-dev.txt
