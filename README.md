@@ -146,6 +146,7 @@ Data Structures & Algorithms solutions in `dsa/` (ARIN-1108 course work):
 - `segment_tree.py` — Segment tree with lazy propagation in O(log n) per operation; range sum/min/max queries, range-add and point assignment over half-open ranges, cross-checked against a brute-force list on 60 random operation sequences
 - `fenwick_tree.py` — Fenwick tree (binary indexed tree) in O(log n) per operation; point updates, prefix/range sums over half-open ranges, and find-by-prefix-sum via binary lifting, cross-checked against a brute-force list on 60 random operation sequences
 - `trie.py` — Trie (prefix tree) for dictionary and autocomplete queries in O(word length); insert/delete with dead-branch pruning, prefix counts without walking every match, sorted prefix listing with a limit, cross-checked against a plain set on 600 random insert/delete operations
+- `avl_tree.py` — AVL tree (self-balancing BST) in worst-case O(log n) per operation; rotations keep sorted input from degenerating into a linked list, insert/delete report whether the key set changed, floor/ceiling queries, cross-checked against a plain set on 600 random insert/delete operations
 
 ```bash
 pip install -r requirements-dev.txt
