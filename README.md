@@ -148,6 +148,7 @@ Data Structures & Algorithms solutions in `dsa/` (ARIN-1108 course work):
 - `trie.py` — Trie (prefix tree) for dictionary and autocomplete queries in O(word length); insert/delete with dead-branch pruning, prefix counts without walking every match, sorted prefix listing with a limit, cross-checked against a plain set on 600 random insert/delete operations
 - `avl_tree.py` — AVL tree (self-balancing BST) in worst-case O(log n) per operation; rotations keep sorted input from degenerating into a linked list, insert/delete report whether the key set changed, floor/ceiling queries, cross-checked against a plain set on 600 random insert/delete operations
 - `max_flow.py` — Maximum flow (Dinic's algorithm) in O(V^2 E); level graph plus blocking flow with current-arc pointers, min-cut partition from the residual graph, cross-checked against brute-force min cut on 60 random graphs
+- `suffix_array.py` — Suffix array + LCP array (Kasai) for substring queries over a fixed text; doubling construction in O(n log^2 n), pattern find/count by binary search, longest repeated substring and distinct-substring count from the LCP array, cross-checked against naive suffix sorting and brute-force substrings on 180 random texts
 
 ```bash
 pip install -r requirements-dev.txt
