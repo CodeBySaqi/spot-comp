@@ -150,6 +150,7 @@ Data Structures & Algorithms solutions in `dsa/` (ARIN-1108 course work):
 - `max_flow.py` — Maximum flow (Dinic's algorithm) in O(V^2 E); level graph plus blocking flow with current-arc pointers, min-cut partition from the residual graph, cross-checked against brute-force min cut on 60 random graphs
 - `suffix_array.py` — Suffix array + LCP array (Kasai) for substring queries over a fixed text; doubling construction in O(n log^2 n), pattern find/count by binary search, longest repeated substring and distinct-substring count from the LCP array, cross-checked against naive suffix sorting and brute-force substrings on 180 random texts
 - `aho_corasick.py` — Aho-Corasick multi-pattern string search in O(n + matches); a trie of patterns plus failure links (KMP lifted to a tree) scans the text once for the whole dictionary, reporting overlaps and suffix patterns, cross-checked against a naive per-pattern scan on 150 random texts
+- `sparse_table.py` — Sparse table for static range queries in O(1) after O(n log n) preprocessing; overlapping power-of-two blocks answer range min/max (and any idempotent op, e.g. gcd) with no updates, argmin included, cross-checked against brute-force scans on 180 random arrays
 
 ```bash
 pip install -r requirements-dev.txt
