@@ -151,6 +151,7 @@ Data Structures & Algorithms solutions in `dsa/` (ARIN-1108 course work):
 - `suffix_array.py` — Suffix array + LCP array (Kasai) for substring queries over a fixed text; doubling construction in O(n log^2 n), pattern find/count by binary search, longest repeated substring and distinct-substring count from the LCP array, cross-checked against naive suffix sorting and brute-force substrings on 180 random texts
 - `aho_corasick.py` — Aho-Corasick multi-pattern string search in O(n + matches); a trie of patterns plus failure links (KMP lifted to a tree) scans the text once for the whole dictionary, reporting overlaps and suffix patterns, cross-checked against a naive per-pattern scan on 150 random texts
 - `sparse_table.py` — Sparse table for static range queries in O(1) after O(n log n) preprocessing; overlapping power-of-two blocks answer range min/max (and any idempotent op, e.g. gcd) with no updates, argmin included, cross-checked against brute-force scans on 180 random arrays
+- `huffman.py` — Huffman coding for optimal prefix-free compression; merging the two rarest nodes with a min-heap builds the minimum-size code in O(n log n), encode/decode round trip with truncated-input detection, optimality cross-checked against brute-force tree shapes on small alphabets
 
 ```bash
 pip install -r requirements-dev.txt
