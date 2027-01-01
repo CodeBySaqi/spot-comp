@@ -152,6 +152,7 @@ Data Structures & Algorithms solutions in `dsa/` (ARIN-1108 course work):
 - `aho_corasick.py` — Aho-Corasick multi-pattern string search in O(n + matches); a trie of patterns plus failure links (KMP lifted to a tree) scans the text once for the whole dictionary, reporting overlaps and suffix patterns, cross-checked against a naive per-pattern scan on 150 random texts
 - `sparse_table.py` — Sparse table for static range queries in O(1) after O(n log n) preprocessing; overlapping power-of-two blocks answer range min/max (and any idempotent op, e.g. gcd) with no updates, argmin included, cross-checked against brute-force scans on 180 random arrays
 - `huffman.py` — Huffman coding for optimal prefix-free compression; merging the two rarest nodes with a min-heap builds the minimum-size code in O(n log n), encode/decode round trip with truncated-input detection, optimality cross-checked against brute-force tree shapes on small alphabets
+- `lca.py` — Lowest common ancestor with binary lifting in O(log n) per query after O(n log n) preprocessing; parent-array input validated as a single tree, kth-ancestor/ancestor/distance queries from the same table, cross-checked against naive parent climbing on 100 random trees
 
 ```bash
 pip install -r requirements-dev.txt
